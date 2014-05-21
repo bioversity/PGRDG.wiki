@@ -29,8 +29,13 @@
 ### Reference term types
 | Variable name | Value | Description |
 | :--- | ---: | :--- | :--- |
-| **** | `:` |  |
-(Must be complete)
+| **kTYPE_REF_TAG** | `:type:ref:tag` | A *tag reference* is a *string* that must correspond to the native identifier of a {@link Tag} object |
+| **kTYPE_REF_TERM** | `:type:ref:term` | A *term reference* is a *string* that must correspond to the identifier of a {@link Term} object |
+| **kTYPE_REF_NODE** | `:type:ref:node` | A *node reference* is an *integer* that must correspond to the native identifier of a {@link Node} object |
+| **kTYPE_REF_EDGE** | `:type:ref:edge` | An *edge reference* is a *string* that must correspond to the native identifier of an {@link Edge} object |
+| **kTYPE_REF_ENTITY** | `:type:ref:entity` | An *entity reference* is a *string* that must correspond to the native identifier of an {@link Entity} object |
+| **kTYPE_REF_UNIT** | `:type:ref:unit` | A *unit reference* is a *string* that must correspond to the native identifier of a {@link Unit} object |
+| **kTYPE_REF_SELF** | `:type:ref:self` | This type defines an *reference* to an *object of the same class* |
 
 ### Default data types
 | Variable name | Value | Description |
