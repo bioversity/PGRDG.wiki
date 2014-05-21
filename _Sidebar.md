@@ -1,4 +1,3 @@
 * [[API]]
- * [[Service application interface]]
- * Global defined variables
+ * [[Service application interface]]<br /><br />**Global defined variables**
  * [[Types]]
