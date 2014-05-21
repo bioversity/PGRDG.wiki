@@ -26,6 +26,54 @@
 | **kTYPE_ENUM** | `:type:enum` | An *enumerated* data type indicates that the referred property may only hold *a term reference*, that is, the *global identifier of a term object*. Enumerated values are by default strings and must reference a term object |
 | **kTYPE_SET** | `:type:enum-set` | An *enumerated set* data type indicates that the referred property may only hold *a list of term reference*, that is, an array of *term native identifiers*. All the elements of this list must be unique |
 
+### Reference term types
+| Variable name | Value | Description |
+| :--- | ---: | :--- | :--- |
+| **** | `:` |  |
+(Must be complete)
+
+### Default data types
+| Variable name | Value | Description |
+| :--- | ---: | :--- | :--- |
+| **kTYPE_TERM_INSTANCE** | `:type:term:instance` | An instance is a term which represents the actual object that it defines, the term represents the metadata and instance at the same time. This happens generally with elements of an enumerated set: an enumerated value instance term will hold data in addition to metadata regarding the object that it defines |
+
+### Default node kinds
+| Variable name | Value | Description |
+| :--- | ---: | :--- | :--- |
+| **kTYPE_NODE_ROOT** | `:kind:root-node` | This kind represents a door or entry point of a tree or graph. It can be either the node from which the whole structure originates from, or a node that represents a specific thematic entry point. In general, such objects will have other attributes that will qualify the kind of the structure |
+(Must be complete)
+
+
+### Default node kinds
+| Variable name | Value | Description |
+| :--- | ---: | :--- | :--- |
+| **kTYPE_NODE_PROPERTY** | `:kind:property-node` | This kind of node references a {@link Tag} object which contains all the necessary information to define and describe a data property |
+| **kTYPE_NODE_ENUMERATED** | `:kind:enumerated-node` | This kind of node describes a controlled vocabulary, it has implicitly the {@link kTYPE_NODE_TYPE} type holding an enumerated set of values. This kind of node can be used to define a specific controlled vocabulary, its elements are related to this node by the {@link kPREDICATE_ENUM_OF} predicate and this node can define a tag referring to the latter using the kPREDICATE_TYPE_OF} predicate |
+| **kTYPE_NODE_ONTOLOGY** | `:type:node:ontology` | This is a graph structure that represents an ontology, the element that bares this attribute is expected to be a root node, structures of this kind usually represent the full set of elements comprising an ontology which will be used by views to create thematic selections |
+| **kTYPE_NODE_TYPE** | `:type:node:type` | This is a structure that represents a type or controlled vocabulary, the element that bares this attribute is expected to be a root node and its structure must be a tree (at most one parent node). The main use of such a kind is to group all elements representing a type or controlled vocabulary that comprises the full set of attributes, views that reference such structures can be used to represent thematic subsets of such types or controlled vocabularies |
+| **kTYPE_NODE_VIEW** | `:type:node:view` | This represents a view into an existing structure or structures, the element that bares this attribute is expected to be a root node and the structure is expected to be either a selection or an aggregation of elements from different existing structures. The main goal is to create specific thematic views |
+| **kTYPE_NODE_TEMPLATE** | `:type:node:template` | This is a view that represents a template, the element that bares this attribute is expected to be a root node and its structure must be a tree (at most one parent node). Templates are generally used to import and export data recorded using elements from the ontologies |
+| **kTYPE_NODE_FORM** | `:type:node:form` | This is a view that represents a search form, the element that bares this attribute is expected to be a root node and its structure must be a tree (at most one parent node). Structures of this kind can be used as search form templates where the branches represent categories and the leaf nodes the attributes to be searched |
+| **kTYPE_NODE_STRUCT** | `:type:node:struct` | This is a view that represents a data structure, the element that bares this attribute is expected to be a root node and its structure must be a tree (at most one parent node). Structures of this kind can be used as templates to define the physical structure of an object |
+| **kTYPE_NODE_SCHEMA** | `:type:node:schema` | This is a view that represents a data schema, the element that bares this attribute is expected to be a root node and its structure must be a tree (at most one parent node). Structures of this kind can be used as templates to define common sub-structures which will be used by structures to define the physical structure of an object |
+| **kTYPE_NODE_FEATURE** | `:type:node:feature` | This kind of node defines a feature, property or attribute of an object that can be described or measured. This kind of node will generally be found as a leaf of the structure describing an object. Plant height is a plant characteristic that belongs to the category of morphological traits: the latter is not a feature, while plant height is |
+| **kTYPE_NODE_METHOD** | `:type:node:method` | This kind of node is required whenever an object's feature can be measured in different ways or with different workflows without becoming a different feature. Plant height is an attribute of a plant which can be measured after a month or at flowering time; the attribute is the same, but the method is different |
+| **kTYPE_NODE_SCALE** | `:type:node:scale` | This kind of node describes in what unit or scale a measurement is expressed in. Plant height may be measured in centimeters or inches, as well as in intervals or finite categories |
+| **kTYPE_NODE_ENUMERATION** | `:type:node:enumeration` | This kind of node describes a controlled vocabulary element. These nodes derive from scale nodes and represent the valid choices of enumeration and enumerated set scale nodes. An ISO 3166 country code could be considered an enumeration node |
+| **kTYPE_NODE_TERM** | `:type:node:term` | This kind of node describes a reference to a term with no specific qualification, this type is only used to qualify a node that has no type.
+
+
+| **** | `:` |  |
+| **** | `:` |  |
+| **** | `:` |  |
+| **** | `:` |  |
+| **** | `:` |  |
+| **** | `:` |  |
+| **** | `:` |  |
+| **** | `:` |  |
+| **** | `:` |  |
+| **** | `:` |  |
+| **** | `:` |  |
 | **** | `:` |  |
 | **** | `:` |  |
 | **** | `:` |  |
