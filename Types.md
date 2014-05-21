@@ -63,18 +63,16 @@
 | **kTYPE_NODE_TERM** | `:type:node:term` | This kind of node describes a reference to a term with no specific qualification, this type is only used to qualify a node that has no type.
 
 
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
-| **** | `:` |  |
+### Cardinality types
+| **kTYPE_LIST** | `:type:list` | A <i>list</i> cardinality type indicates that the referred property will hold a <i>list of values</i> whose elements will have the data type defined by the <i>data type</i> property |
+| **kTYPE_CATEGORICAL** | `:type:categorical` | A <i>categorical</i> property is one which can take on one of a limited, and usually fixed, number of possible values. In general, properties which take their values from an enumerated set of choices are of this kind |
+| **kTYPE_QUANTITATIVE** | `:type:quantitative` | A <i>quantitative</i> property is one whose type of information based in quantities or else quantifiable data. In general numerical values which can be aggregated in ranges fall under this category |
+| **kTYPE_DISCRETE** | `:type:discrete` | A <i>discrete</i> property is one which may <em>take an indefinite number of values</em>, which <em>differentiates it from a categorical</em> property, and whose values are <em>not continuous</em>, which <em>differentiates it from a quantitative property</em> |
+| **kTYPE_PRIVATE_IN** | `:type:private-in` | A <i>private input</i> cardinality type indicates that the referred property is handled internally and it must not be set by clients |
+| **kTYPE_PRIVATE_OUT** | `:type:private-out` | A <i>private output</i> cardinality type indicates that the referred property internal and it should not be displayed to clients |
+
+
+### Relationship types
+ | **kTYPE_RELATIONSHIP_IN** | `:relationship:in` | An <i>incoming relationship</i> indicates that the relationship is originating from an external vertex directed to the current vertex |
+| **kTYPE_RELATIONSHIP_OUT** | `:relationship:out` | An <i>outgoing relationship</i> indicates that the relationship is originating from the current vertex directed to an external vertex |
+| **kTYPE_RELATIONSHIP_ALL** | `:relationship:all` | An <i>cross referenced relationship</i> indicates that the relationship is going in both directions: from the current vertex to an external vertex and from the external vertex to the current vertex |
