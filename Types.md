@@ -64,6 +64,8 @@
 
 
 ### Cardinality types
+| Variable name | Value | Description |
+| :--- | ---: | :--- | :--- |
 | **kTYPE_LIST** | `:type:list` | A <i>list</i> cardinality type indicates that the referred property will hold a <i>list of values</i> whose elements will have the data type defined by the <i>data type</i> property |
 | **kTYPE_CATEGORICAL** | `:type:categorical` | A <i>categorical</i> property is one which can take on one of a limited, and usually fixed, number of possible values. In general, properties which take their values from an enumerated set of choices are of this kind |
 | **kTYPE_QUANTITATIVE** | `:type:quantitative` | A <i>quantitative</i> property is one whose type of information based in quantities or else quantifiable data. In general numerical values which can be aggregated in ranges fall under this category |
@@ -73,6 +75,8 @@
 
 
 ### Relationship types
- | **kTYPE_RELATIONSHIP_IN** | `:relationship:in` | An <i>incoming relationship</i> indicates that the relationship is originating from an external vertex directed to the current vertex |
+| Variable name | Value | Description |
+| :--- | ---: | :--- | :--- |
+| **kTYPE_RELATIONSHIP_IN** | `:relationship:in` | An <i>incoming relationship</i> indicates that the relationship is originating from an external vertex directed to the current vertex |
 | **kTYPE_RELATIONSHIP_OUT** | `:relationship:out` | An <i>outgoing relationship</i> indicates that the relationship is originating from the current vertex directed to an external vertex |
 | **kTYPE_RELATIONSHIP_ALL** | `:relationship:all` | An <i>cross referenced relationship</i> indicates that the relationship is going in both directions: from the current vertex to an external vertex and from the external vertex to the current vertex |
