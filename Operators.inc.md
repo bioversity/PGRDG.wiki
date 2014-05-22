@@ -1,3 +1,5 @@
+Here is the enumerated set definition of all standard match operators.
+
 ###String operators
 
 | Variable name | Value | Type | Description |
