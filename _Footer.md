@@ -1,2 +1,1 @@
-***
-<center>[[Home]]   ~   [[Frontend API]]   ~   [[Service APIs]]</center>
+<p align="center">[[Home]]&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;[[Frontend API]]&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;[[Service APIs]]</p>
