@@ -1,3 +1,5 @@
+This page contains the default type and kind definitions.
+
 ### Primitive data types
 | Variable name | Value | Description |
 | :--- | ---: | :--- | :--- |
