@@ -1,4 +1,4 @@
-Here is the enumerated set definition of all standard match operators.
+This page contains the enumerated set definition of all standard match operators.
 
 ###String operators
 
