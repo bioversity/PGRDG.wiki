@@ -1,4 +1,5 @@
 * [[Frontend API]]
 * [[Service APIs]]
  * [[Api.inc]]
+ * [[Operators.inc]]
  * [[Types.inc]]
