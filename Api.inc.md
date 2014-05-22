@@ -30,7 +30,7 @@
 
 
 ===
-### PAGING
+### Paging
 
 | Variable name | Value | Type | Description |
 | :--- | ---: | :--- | :--- |
@@ -40,7 +40,7 @@
 | **kAPI_PAGING_AFFECTED** | `affected` | Affected | *This tag indicates the total number of affected records* |
 
 ===
-### STATE
+### State
 
 | Variable name | Value | Type | Description |
 | :--- | ---: | :--- | :--- |
@@ -49,7 +49,7 @@
 | **kAPI_STATE_ERROR** | `error` | Error | *Error state | *The service encountered an error* |
 
 ===
-### DICTIONARY
+### Dictionary
 
 | Variable name | Value | Type | Description |
 | :--- | ---: | :--- | :--- |
@@ -58,7 +58,7 @@
 | **kAPI_DICTIONARY_IDS** | `ids` | IDs list | *This tag indicates the dictionary list of identifiers* |
 
 ===
-### OPERATIONS
+### Operations
 
 | Variable name | Value | Type | Description |
 | :--- | ---: | :--- | :--- |
@@ -74,7 +74,7 @@
 | **kAPI_OP_GET_NODE_ENUMERATIONS** | `getNodeEnumerations` | Get node enumerations | *This tag defines the get node enumerations operation | *The service will return the enumerated set related to the provided node | *This operation expects the following parameters:<ul><li><tt>{@link kAPI_PARAM_NODE}</tt>: <em>Node</em>. This required parameter is an integer referencing the node native identifier.</ul>The result will be returned in the {@link kAPI_RESPONSE_RESULTS} section of the response, it will be an array whose elements are structured as follows:<ul><li><tt>{@link kAPI_RESULT_ENUM_TERM}</tt>: The enumerated value identifier.<li><tt>{@link kAPI_RESULT_ENUM_NODE}</tt>: The enumerated value node identifier.<li><tt>{@link kAPI_RESULT_ENUM_LABEL}</tt>: The enumerated value label.<li><tt>{@link kAPI_RESULT_ENUM_DESCR}</tt>: The enumerated value description.<li><tt>{@link kAPI_RESULT_ENUM_KIND}</tt>: The enumerated value kind.<li><tt>{@link kAPI_RESULT_ENUM_CHILDREN}</tt>: If the current enumeration has sub-elements, this item will contain the elements array.</ul> |
 
 ===
-### REQUEST PARAMETERS
+### Request parameters
 
 | Variable name | Value | Type | Description |
 | :--- | ---: | :--- | :--- |
@@ -85,7 +85,7 @@
 
 
 ===
-### GENERIC REQUEST FLAG PARAMETERS
+### Generic request flag parameters
 
 | Variable name | Value | Type | Description |
 | :--- | ---: | :--- | :--- |
@@ -95,7 +95,7 @@
 
 
 ===
-### REFERENCE COUNT FLAG REQUEST PARAMETERS
+### Reference count flag request parameters
 
 | Variable name | Value | Type | Description |
 | :--- | ---: | :--- | :--- |
