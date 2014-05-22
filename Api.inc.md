@@ -22,5 +22,9 @@
 | Variable name | Value | Type | Description |
 | :--- | ---: | :--- | :--- |
 | **kAPI_STATUS_STATE** | `state` | State | *This tag provides a general indicatrion on the outcome of the operation, it can take two values:*<ul><li>*[kAPI_STATE_IDLE](#State): This indicates that the operation has not yet started*</li><li>*[kAPI_STATE_OK](#State): This indicates that the operation was successful*</li><li>*[kAPI_STATE_ERROR](#State): This indicates that the operation failed*</li></ul> |
-
+| **kAPI_STATUS_CODE** | `code` | Code | *This tag indicates a status code* |
+| **kAPI_STATUS_FILE** | `file` | File | *This tag indicates the source filename* |
+| **kAPI_STATUS_LINE** | `line` | Line | *This tag indicates the source file line* |
+| **kAPI_STATUS_MESSAGE** | `message` | Message | *This tag indicates a status message* |
+| **kAPI_STATUS_TRACE** | `trace` | Trace | *This tag indicates the exception trace* |
 ===
