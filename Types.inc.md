@@ -8,6 +8,7 @@ This page contains the default type and kind definitions.
 | **kTYPE_INT** | `:type:int` | An *integer* data type indicates that the referred property may hold a *32 or 64 bit integral numeric value* |
 | **kTYPE_FLOAT** | `:type:float` | A *float* data type indicates that the referred property may hold a *floating point number*, also known as *double* or *real*. The precision of such value is not inferred, in general it will be a *32 or 64 bit real* |
 
+===
 ### Structured data types
 | Variable name | Value | Description |
 | :--- | ---: | :--- | :--- |
@@ -17,17 +18,20 @@ This page contains the default type and kind definitions.
 | **kTYPE_TYPED_LIST** | `:type:typed-list` | This data type defines a *list of elements categorised by type*. The list elements are composed by <em>two key/value pairs</em>. The first pair has the {@link kTAG_TYPE} tag as its key and the value represents the type of the element. The second pair has an unspecified tag as the key and the value represents the element's value qualified by the previous pair. No two elements may share the same type and only one element may omit the type pair |
 | **kTYPE_SHAPE** | `:type:shape` | This data type defines a *shape structure*, this type of object represents a geometric shape and it is expressed as a GeoJSON construct.<br /><br />It is an array composed by two key/value pairs:<ul><li>`{@link kTAG_SHAPE_TYPE}`: The element indexed by this string contains the code indicating the type of the shape, these are the supported values:<ul><li>`Point`: A point</li><li><tt>LineString</tt>: A list of non closed points.</li><li>`Polygon`: A polygon, including its rings.</li></ul></li><li>`{@link kTAG_SHAPE_GEOMETRY}`: The element indexed by this string contains the *geometry of the shape*, which has a structure depending on the shape type:<ul><li>`Point`: The point is an array of two floating point numbers, respectively the *longitude* and *latitude*.</li><li>`LineString`: A line string is an array of points expressed as the `Point` geometry.</li><li>`Polygon`: A polygon is a list of rings whose geometry is like the `LineString` geometry, except that the first and last point must match.<br />The first ring represents the outer boundary of the polygon, the other rings are optional and represent holes in the polygon.</ul></li></ul> |
 
+===
 ### Standard data types
 | Variable name | Value | Description |
 | :--- | ---: | :--- | :--- |
 | **kTYPE_URL** | `:type:url` | A *link* data type indicates that the referred property is a *string* representing an *URL* which is an internet link or network address |
 
+===
 ### Enumerated data types
 | Variable name | Value | Description |
 | :--- | ---: | :--- | :--- |
 | **kTYPE_ENUM** | `:type:enum` | An *enumerated* data type indicates that the referred property may only hold *a term reference*, that is, the *global identifier of a term object*. Enumerated values are by default strings and must reference a term object |
 | **kTYPE_SET** | `:type:enum-set` | An *enumerated set* data type indicates that the referred property may only hold *a list of term reference*, that is, an array of *term native identifiers*. All the elements of this list must be unique |
 
+===
 ### Reference term types
 | Variable name | Value | Description |
 | :--- | ---: | :--- | :--- |
@@ -39,11 +43,13 @@ This page contains the default type and kind definitions.
 | **kTYPE_REF_UNIT** | `:type:ref:unit` | A *unit reference* is a *string* that must correspond to the native identifier of a {@link Unit} object |
 | **kTYPE_REF_SELF** | `:type:ref:self` | This type defines an *reference* to an *object of the same class* |
 
+===
 ### Default data types
 | Variable name | Value | Description |
 | :--- | ---: | :--- | :--- |
 | **kTYPE_TERM_INSTANCE** | `:type:term:instance` | An instance is a term which represents the actual object that it defines, the term represents the metadata and instance at the same time. This happens generally with elements of an enumerated set: an enumerated value instance term will hold data in addition to metadata regarding the object that it defines |
 
+===
 ### Default node kinds
 | Variable name | Value | Description |
 | :--- | ---: | :--- | :--- |
@@ -63,7 +69,7 @@ This page contains the default type and kind definitions.
 | **kTYPE_NODE_ENUMERATION** | `:type:node:enumeration` |  This kind of node describes a controlled vocabulary element. These nodes derive from scale nodes and represent the valid choices of enumeration and enumerated set scale nodes. An ISO 3166 country code could be considered an enumeration node |
 | **kTYPE_NODE_TERM** | `:type:node:term` |  This kind of node describes a reference to a term with no specific qualification, this type is only used to qualify a node that has no type |
 
-
+===
 ### Default node kinds
 | Variable name | Value | Description |
 | :--- | ---: | :--- | :--- |
@@ -82,7 +88,7 @@ This page contains the default type and kind definitions.
 | **kTYPE_NODE_ENUMERATION** | `:type:node:enumeration` | This kind of node describes a controlled vocabulary element. These nodes derive from scale nodes and represent the valid choices of enumeration and enumerated set scale nodes. An ISO 3166 country code could be considered an enumeration node |
 | **kTYPE_NODE_TERM** | `:type:node:term` | This kind of node describes a reference to a term with no specific qualification, this type is only used to qualify a node that has no type.
 
-
+===
 ### Cardinality types
 | Variable name | Value | Description |
 | :--- | ---: | :--- | :--- |
@@ -93,7 +99,7 @@ This page contains the default type and kind definitions.
 | **kTYPE_PRIVATE_IN** | `:type:private-in` | A <i>private input</i> cardinality type indicates that the referred property is handled internally and it must not be set by clients |
 | **kTYPE_PRIVATE_OUT** | `:type:private-out` | A <i>private output</i> cardinality type indicates that the referred property internal and it should not be displayed to clients |
 
-
+===
 ### Relationship types
 | Variable name | Value | Description |
 | :--- | ---: | :--- | :--- |
