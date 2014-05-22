@@ -107,7 +107,7 @@
 | **kAPI_PARAM_HAS_ENTITY_REFS** | `entity-refs` | Has entity references (boolean) | *This parameter adds a filter to the current query selecting all objects which are referenced or not by <em>entity objects</em> | *If the parameter is <tt>TRUE</tt>, it means that the service should only select objects which have the {@link kTAG_ENTITY_COUNT} property <em>greater than zero</em>; if the value is <tt>FALSE</tt>, it means that the service should only select objects which have the {@link kTAG_ENTITY_COUNT} property <em>equal to zero</em> | *If the parameter is omitted, the filter will not be used* |
 
 ===
-### ENUMERATION RESULT PARAMETERS
+### Enumeration result parameters
 
 | Variable name | Value | Type | Description |
 | :--- | ---: | :--- | :--- |
