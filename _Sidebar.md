@@ -1,4 +1,5 @@
 * [[API]]
- * [[Service application interface]]<br /><br />**Global defined variables**
+* [[Service APIs]]
+ * [[Service application interface]]<br />
  * [[Api.inc]]
  * [[Types.inc]]
