@@ -1,6 +1,6 @@
 This repository is the graphical interface that allow users to interact with some base features of the [Ontology Wrapper Service](https://github.com/milko/OntologyWrapper).<br />
 You can see the working demo here: http://pgrdiversity.bioversityinternational.org
 ***
-| DOCUMENTATION ||
+| HOW THE INTERFACE WORKS | DOCUMENTATION | SOME REFERENCES |
 |:-:|:-:|:-:|
-| [!Image PICOL Document Sans](http://picol.iod.io/generator/1.2/common/include/generator.php?size=128&color=000000&img=document_sans.png&badge=badge_information.svg&new_dir=picol_prerelease/21-10-2014/087519400_1413847523/picol_prerelease_102114&action=show&rand=6.478913668426479 "View documentation") | | |
+| ![Image: PICOL Cooler](https://raw.githubusercontent.com/bioversity/PGRDG/496d78a232e93ffb325ee5e5891d4a88591ab02e/common/media/img/github%20wiki/cooler_128_C1D82F.png) | ![Image: PICOL Document Sans](https://raw.githubusercontent.com/bioversity/PGRDG/496d78a232e93ffb325ee5e5891d4a88591ab02e/common/media/img/github%20wiki/document_sans_information_128_C1D82F.png) | ![Image: PICOL Sitemap](https://raw.githubusercontent.com/bioversity/PGRDG/496d78a232e93ffb325ee5e5891d4a88591ab02e/common/media/img/github%20wiki/sitemap_128_C1D82F.png) |
