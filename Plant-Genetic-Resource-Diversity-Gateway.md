@@ -3,4 +3,4 @@ You can see the working demo here: http://pgrdiversity.bioversityinternational.o
 ***
 | DOCUMENTATION ||
 |:-:|:-:|:-:|
-| [!Image PICOL Document Sans](http://picol.iod.io/generator/1.2/common/include/generator.php?size=128&color=C1D82F&img=document_sans.svg&badge=badge_information.svg "View documentation") | | |
+| [!Image PICOL Document Sans](http://picol.iod.io/generator/1.2/common/include/generator.php?size=128&color=000000&img=document_sans.png&badge=badge_information.svg&new_dir=picol_prerelease/21-10-2014/087519400_1413847523/picol_prerelease_102114&action=show&rand=6.478913668426479 "View documentation") | | |
