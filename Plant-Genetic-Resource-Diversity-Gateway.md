@@ -1,0 +1,2 @@
+This repository is the graphical interface that allow users to interact with some based features of the [Ontology Wrapper Service](https://github.com/milko/OntologyWrapper).<br />
+You can see the working demo here: http://pgrdiversity.bioversityinternational.org
