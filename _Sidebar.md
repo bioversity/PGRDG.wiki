@@ -4,3 +4,6 @@
  * [[Operators.inc]]
  * [[Tags.inc]]
  * [[Types.inc]]
+
+* [[Documentation]]
+ * [[Installing and configuring]]
