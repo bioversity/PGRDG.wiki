@@ -1,9 +1,10 @@
-* [[Frontend API]]
-* [[Service APIs]]
+## [[Documentation]]
+* [[Installing and configuring]]
+* Definitions
  * [[Api.inc]]
  * [[Operators.inc]]
  * [[Tags.inc]]
  * [[Types.inc]]
-
-## [[Documentation]]
-* [[Installing and configuring]]
+* API
+ * [[Frontend API]]
+ * [[Service APIs]]
