@@ -5,5 +5,5 @@
  * [[Tags.inc]]
  * [[Types.inc]]
 
-* [[Documentation]]
+# [[Documentation]]
  * [[Installing and configuring]]
