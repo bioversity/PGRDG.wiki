@@ -1,3 +1,4 @@
+## < [[Home]]
 ## [[How the interface works]]
 ## [[Documentation]]
 * [[Installing and configuring]]
