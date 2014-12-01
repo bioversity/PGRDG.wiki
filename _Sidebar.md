@@ -6,4 +6,4 @@
  * [[Types.inc]]
 
 ### [[Documentation]]
- * [[Installing and configuring]]
+* [[Installing and configuring]]
