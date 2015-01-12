@@ -5,7 +5,7 @@ Asynchronous communications between user Interface and Proxy are also crypted wi
 
 ---
 
-**Legend**<br />
+### Legend
 * `S-RSApriv` = Service's RSA private key<br />
 * `S-RSApub` = Service's RSA public key<br />
 * `U-RSApriv` = User's (Proxy) private key<br />
@@ -13,6 +13,9 @@ Asynchronous communications between user Interface and Proxy are also crypted wi
 
 <br />
 
-| ACTION        | SERVICE |     | PROXY |
-| :------------ | :------ | :-: | :---- |
-| `user-invite` | ```S-RSApriv(Request+U-RSApub)``` | **⇦** | ```S-RSApub(Request+U-RSApub)``` |
+##### Action: `user-invite`
+| SERVICE  |     | PROXY  |
+| :------: | :-: | :----: |
+| ```S-RSApriv(Request+U-RSApub)```    | **⇦** | ```S-RSApub(Request+U-RSApub)```      |
+|               **⇩**                  |       |                                       | 
+| ```U-RSApub(Response+fingerprint)``` | **⇨** | ```U-RSApriv(Response+fingerprint)``` |
