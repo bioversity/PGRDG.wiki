@@ -19,3 +19,8 @@ Asynchronous communications between user Interface and Proxy are also crypted wi
 | ```S-RSApriv(Request+U-RSApub)```    | **⇦** | ```S-RSApub(Request+U-RSApub)```      |
 |               **⇩**                  |       |                                       | 
 | ```U-RSApub(Response+fingerprint)``` | **⇨** | ```U-RSApriv(Response+fingerprint)``` |
+
+##### All other actions
+| ```S-RSApriv(Request+fingerprint)``` | **⇦** | ```S-RSApub(Request+fingerprint)```   |
+|               **⇩**                  |       |                                       | 
+| ```U-RSApub(Response+fingerprint)``` | **⇨** | ```U-RSApriv(Response+fingerprint)``` |
