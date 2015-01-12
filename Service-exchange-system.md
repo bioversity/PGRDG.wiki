@@ -10,17 +10,20 @@ Asynchronous communications between user Interface and Proxy are also crypted wi
 * `S-RSApub` = Service's RSA public key<br />
 * `U-RSApriv` = User's (Proxy) private key<br />
 * `U-RSApub` = User's (Proxy) public key
+* `fingerprint` = The user fingerprint, generated on its creation
 
 <br />
 
 ##### Action: `user-invite`
-| SERVICE  |     | PROXY  |
-| :------: | :-: | :----: |
+| SERVICE                              |       | PROXY                                 |
+| :----------------------------------: | :---: | :-----------------------------------: |
 | ```S-RSApriv(Request+U-RSApub)```    | **⇦** | ```S-RSApub(Request+U-RSApub)```      |
 |               **⇩**                  |       |                                       | 
 | ```U-RSApub(Response+fingerprint)``` | **⇨** | ```U-RSApriv(Response+fingerprint)``` |
 
 ##### All other actions
+| SERVICE                              |       | PROXY                                 |
+| :----------------------------------: | :---: | :-----------------------------------: |
 | ```S-RSApriv(Request+fingerprint)``` | **⇦** | ```S-RSApub(Request+fingerprint)```   |
 |               **⇩**                  |       |                                       | 
 | ```U-RSApub(Response+fingerprint)``` | **⇨** | ```U-RSApriv(Response+fingerprint)``` |
