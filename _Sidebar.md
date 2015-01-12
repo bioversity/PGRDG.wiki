@@ -2,6 +2,7 @@
 ## [[How the interface works]]
 ## [[Documentation]]
 * [[Installing and configuring]]
+* [[Service exchange system]]
 
 ## [[References]]
 * Definitions
