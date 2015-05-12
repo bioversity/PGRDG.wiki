@@ -47,7 +47,8 @@ On Mac:
 ```bash
 $ chown -R _www:_www /var/www/
 ```
-
+<br />
+<br />
 
 Done.<br />
 Open the browser, load the interface and everything should work `;) `
