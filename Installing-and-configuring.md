@@ -22,7 +22,16 @@ If you want to manage your own database, you need also other packages listed bel
 #### 2. Create the RSA keys for encrypt client and web interface communications
 Make sure to have right root permissions with these commands.
 ```shell
-cd common/include/conf/.rsa_keys
-sudo openssl genrsa -out rsa_2048_priv.pem 2048
-sudo openssl rsa -pubout -in rsa_2048_priv.pem -out rsa_2048_pub.pem
+$ cd common/include/conf/.rsa_keys
+$ openssl genrsa -out rsa_2048_priv.pem 2048
+$ openssl rsa -pubout -in rsa_2048_priv.pem -out rsa_2048_pub.pem
 ```
+
+#### 3. Associate the interface to the OntologyWrapper
+In order to let the interface working, you must download at least the [variables definitions](https://github.com/bioversity/PGRDG-definitions).<br />
+Such definitions are synchronized with the OntologyWrapper queries and responses, in other word the interface must speak the OntolologyWrapper language.<br />
+In this way, the PGRDG interface and the OntologyWrapper can be placed in different machines, so you could use the definitions package as Proxy between them.
+
+Open the [common/include/conf/interface/site.js](https://github.com/bioversity/PGRDG/blob/master/common/include/conf/interface/site.js) configuration file, and change the value of `url` key and of `definitions_dir` key.<br />
+The `url` key expects an "http" host value and the `definitions_dir` key expects a local path value.<br />
+Consider the `sshfs` remote mounting if you want to use a remote Proxy definitions files.
