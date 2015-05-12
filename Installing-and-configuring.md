@@ -17,7 +17,7 @@ If you want to manage your own database, you need also other packages listed bel
 
 ____
 
-## Installation step by step
+## Step by step installation
 #### 1. Clone the repo in your favourite folder.
 `git clone https://github.com/bioversity/PGRDG.git .`
 
