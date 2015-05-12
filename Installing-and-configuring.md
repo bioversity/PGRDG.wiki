@@ -32,6 +32,9 @@ In order to let the interface working, you must download at least the [variables
 Such definitions are synchronized with the OntologyWrapper queries and responses, in other word the interface must speak the OntolologyWrapper language.<br />
 In this way, the PGRDG interface and the OntologyWrapper can be placed in different machines, so you could use the definitions package as Proxy between them.
 
-Open the [common/include/conf/interface/site.js](https://github.com/bioversity/PGRDG/blob/master/common/include/conf/interface/site.js) configuration file, and change the value of `url` key and of `definitions_dir` key.<br />
+Open the [common/include/conf/interface/site.js](https://github.com/bioversity/PGRDG/blob/master/common/include/conf/interface/site.js) configuration file, and change the value of [`url`](https://github.com/bioversity/PGRDG/blob/master/common/include/conf/interface/site.js#L3) key and of [`definitions_dir`](https://github.com/bioversity/PGRDG/blob/master/common/include/conf/interface/site.js#L6) key.<br />
 The `url` key expects an "http" host value and the `definitions_dir` key expects a local path value.<br />
-Consider the `sshfs` remote mounting if you want to use a remote Proxy definitions files.
+Consider the `sshfs` remote mounting if you want to use a remote Proxy definitions.
+
+Done.<br />
+Open the browser, load the interface and everything should work ;) 
