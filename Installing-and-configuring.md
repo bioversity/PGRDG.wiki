@@ -37,5 +37,16 @@ Open the [common/include/conf/interface/site.js](https://github.com/bioversity/P
 The `url` key expects an "http" host value and the `definitions_dir` key expects a local path value.<br />
 Consider the `sshfs` remote mounting if you want to use a remote Proxy definitions.
 
+#### 4. Give the write permissions
+On Linux:
+```bash
+$ chown -R root:www-data /var/wwww/
+```
+On Mac:
+```bash
+$ chown -R _www:_www /var/www/
+```
+
+
 Done.<br />
 Open the browser, load the interface and everything should work ;) 
