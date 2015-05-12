@@ -15,7 +15,7 @@ If you want to manage your own database, you need also other packages listed bel
  * [MongoDB](http://www.mongodb.org/) - http://www.mongodb.org/
  * [Ontology Wrapper](https://github.com/milko/OntologyWrapper) - https://github.com/milko/OntologyWrapper
 
-----
+====
 
 ## Installation step by step
 #### 1. Clone the repo in your favourite folder.
