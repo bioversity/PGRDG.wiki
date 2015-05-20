@@ -1,7 +1,7 @@
 ## Before start
 In order to install this interface you need before to install [GPG](https://www.gnupg.org) and the followings php5 packages:
- * php5-curl
- * php5-json
+ * `php5-curl`
+ * `php5-json`
 
 [GPG](https://www.gnupg.org) is most important because the interface uses it to generate new invited user ID.<br />
 See also [[installing GPG on your machine]].
