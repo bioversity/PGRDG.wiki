@@ -2,7 +2,7 @@
 ## [[How the interface works]]
 ## [[Documentation]]
 * [[Installing and configuring]]
-  * [[Installing-GPG-on-your-machine]]
+  * [[Installing GPG on your machine]]
 * [[Service exchange system]]
 
 ## [[References]]
