@@ -1,20 +1,12 @@
 ## Before start
-In order to install this interface you need before to install [MongoDB](http://www.mongodb.org/), the [Ontology Wrapper](https://github.com/milko/OntologyWrapper) and all the php5 packages listed below:
-* **Required dependancies**
- * [Service definitions](https://github.com/bioversity/PGRDG-definitions) repository<br />
-   Clone the repo in a folder in your System. Once you will installed the PGRDG interface you shall edit the [`site.js`](https://github.com/bioversity/PGRDG/blob/master/common/include/conf/interface/site.js) file and insert the full path `definitions_dir` section (default value is `/Service/Library/definitions`)
- * GPG (Mac users follow this guide: http://macgpg.sourceforge.net/docs/howto-build-gpg-osx.txt.asc)
- * PHP5+
-    * php5-curl
-    * php5-json
-    * php5-mongo
+In order to install this interface you need before to install [GPG](https://www.gnupg.org) and the followings php5 packages:
+ * php5-curl
+ * php5-json
 
+[GPG](https://www.gnupg.org) is most important because the interface uses it to generate new invited user ID.<br />
+See also [[installing GPG on your machine]].
 
-If you want to manage your own database, you need also other packages listed below:
-
-* **Other dependancies**
- * [MongoDB](http://www.mongodb.org/) - http://www.mongodb.org/
- * [Ontology Wrapper](https://github.com/milko/OntologyWrapper) - https://github.com/milko/OntologyWrapper
+Is intended that you've already installed and configured [MongoDB](http://www.mongodb.org/) and the [Ontology Wrapper](https://github.com/milko/OntologyWrapper) on your machine.
 
 ____
 
@@ -50,8 +42,6 @@ On Mac:
 ```bash
 $ chown -R _www:_www /var/www/
 ```
-<br />
-<br />
 
-Done.<br />
+That's it.<br />
 Open the browser, load the interface and everything should work `;) `
