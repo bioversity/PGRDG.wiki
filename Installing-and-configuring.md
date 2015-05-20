@@ -24,7 +24,9 @@ ____
 #### 2. Create the RSA keys for encrypt client and web interface communications
 Make sure to have right root permissions with these commands (if needed, use `sudo` before commands).
 ```shell
-$ cd common/include/conf/.rsa_keys
+$ cd common/include/conf/
+$ mkdir .rsa_keys
+$ cd .rsa_keys
 $ openssl genrsa -out rsa_2048_priv.pem 2048
 $ openssl rsa -pubout -in rsa_2048_priv.pem -out rsa_2048_pub.pem
 ```
