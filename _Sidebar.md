@@ -1,6 +1,6 @@
-## < [[Home]]
+## ‹ [[Home]]
 ### [[How the interface works]]
-* [[Service data exchange]]
+* ⅈ [[Service data exchange]]
 
 ### [[General documentation]]
 * [[Installing and configuring]]
