@@ -2,12 +2,12 @@
 ### [[How the interface works]]
 * [[Service data exchange]]
 
-## [[Documentation]]
+### [[General documentation]]
 * [[Installing and configuring]]
   * [[Installing GPG on your machine]]
 * [[Service exchange system]]
 
-## [[References]]
+### [[References]]
 * Definitions
  * [[Api.inc]]
  * [[Operators.inc]]
