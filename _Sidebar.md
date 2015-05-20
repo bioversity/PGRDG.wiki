@@ -1,5 +1,5 @@
 ## < [[Home]]
-## [[How the interface works]]
+### [[How the interface works]]
 ## [[Documentation]]
 * [[Installing and configuring]]
   * [[Installing GPG on your machine]]
