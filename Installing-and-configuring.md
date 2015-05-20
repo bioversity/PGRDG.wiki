@@ -3,6 +3,7 @@ In order to install this interface you need before to install [MongoDB](http://w
 * **Required dependancies**
  * [Service definitions](https://github.com/bioversity/PGRDG-definitions) repository<br />
    Clone the repo in a folder in your System. Once you will installed the PGRDG interface you shall edit the [`site.js`](https://github.com/bioversity/PGRDG/blob/master/common/include/conf/interface/site.js) file and insert the full path `definitions_dir` section (default value is `/Service/Library/definitions`)
+ * GPG (Mac users follow this guide: http://macgpg.sourceforge.net/docs/howto-build-gpg-osx.txt.asc)
  * PHP5+
     * php5-curl
     * php5-json
