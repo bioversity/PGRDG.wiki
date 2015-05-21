@@ -3,7 +3,7 @@ In order to install this interface you need before to install [GPG](https://www.
  * `php5-curl`
  * `php5-json`
 
-[GPG](https://www.gnupg.org) is most important because the interface uses it to generate new invited user ID.<br />
+[GPG](https://www.gnupg.org) is very important because the interface uses it for generate new invited users ID.<br />
 See also [[installing GPG on your machine]].
 
 Is intended that you've already installed and configured [MongoDB](http://www.mongodb.org/) and the [Ontology Wrapper](https://github.com/milko/OntologyWrapper) on your machine.
